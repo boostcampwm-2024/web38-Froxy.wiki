@@ -7,6 +7,7 @@ Welcome to the web38-Froxy wiki!
 ## Scrum
 
 ## Meetings
+[10.28 Meeting](https://github.com/boostcampwm-2024/web38-Froxy/wiki/10.28-Meeting)
 
 ## Trouble Shooting
 
