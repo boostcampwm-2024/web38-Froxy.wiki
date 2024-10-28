@@ -1,4 +1,4 @@
-- [Ground Rules](https://github.com/boostcampwm-2024/web38-Froxy/wiki/Ground-rules)
+- ### [Ground Rules](https://github.com/boostcampwm-2024/web38-Froxy/wiki/Ground-rules)
 - Conventions
 - Scrum
 - Meeting
