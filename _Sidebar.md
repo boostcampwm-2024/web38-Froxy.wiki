@@ -1,4 +1,4 @@
-- ### [Wiki](https://github.com/boostcampwm-2024/web38-Froxy/wiki)
+- ### [HomePage](https://github.com/boostcampwm-2024/web38-Froxy/wiki)
 - ### [Ground Rules](https://github.com/boostcampwm-2024/web38-Froxy/wiki/Ground-rules)
 - ### Conventions
 - ### Scrum
