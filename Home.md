@@ -16,6 +16,7 @@ Welcome to the web38-Froxy wiki!
 [10.31 Meeting](https://github.com/boostcampwm-2024/web38-Froxy/wiki/10.31-Meeting)
 
 ## Presentations
+[10.31 Presentation](https://github.com/boostcampwm-2024/web38-Froxy/wiki/10.31-Presentation)
 
 ## Trouble Shooting
 
