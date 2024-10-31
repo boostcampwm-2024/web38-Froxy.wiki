@@ -15,4 +15,4 @@ Welcome to the web38-Froxy wiki!
 
 ## Trouble Shooting
 
-## Desing
+## Design
