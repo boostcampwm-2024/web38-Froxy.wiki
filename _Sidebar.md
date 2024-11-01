@@ -13,4 +13,5 @@
   - [10.31 Presentation](https://github.com/boostcampwm-2024/web38-Froxy/wiki/10.31-Presentation)
 - ### Trouble Shooting
 - ### Tech Wiki
+  - [Jenkins를 이용한 CI/CD](https://github.com/boostcampwm-2024/web38-Froxy/wiki/Jenkins%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-CICD-%EC%A0%81%EC%9A%A9%EA%B8%B0)
 - ### Design
