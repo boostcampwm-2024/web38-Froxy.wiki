@@ -12,4 +12,5 @@
 - ### Presentations
   - [10.31 Presentation](https://github.com/boostcampwm-2024/web38-Froxy/wiki/10.31-Presentation)
 - ### Trouble Shooting
+- ### Tech Wiki
 - ### Design
