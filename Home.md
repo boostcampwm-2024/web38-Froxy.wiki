@@ -18,6 +18,8 @@ Welcome to the web38-Froxy wiki!
 
 [10.31 Meeting](https://github.com/boostcampwm-2024/web38-Froxy/wiki/10.31-Meeting)
 
+[11.04 Meeting](https://github.com/boostcampwm-2024/web38-Froxy/wiki/11.04-Meeting)
+
 [11.05 Meeting](https://github.com/boostcampwm-2024/web38-Froxy/wiki/11.05-Meeting)
 
 ## Presentations
