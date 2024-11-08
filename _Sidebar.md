@@ -2,7 +2,7 @@
 <h2>💻 Project</h2>
 <ul>
 <li><a href="https://github.com/boostcampwm-2024/web38-Froxy/wiki/Ground-rules">📌 Ground Rules</a></li>
-<li><a href="">📌 Conventions</a></li>
+<li><a href="https://github.com/boostcampwm-2024/web38-Froxy/wiki/Conventions">📌 Conventions</a></li>
 </ul>
 <h2>📆 Meeting</h2>
   <details>
