@@ -2,6 +2,9 @@
 
 ## 1️⃣ Branch Rules
 
+![image](https://github.com/user-attachments/assets/37ae9f22-b04c-4612-9e8f-61eae2a696d3)
+
+
 - Main : 개발 브랜치(dev)
 - Release : 배포 브랜치
 - Feature : 기능 브랜치
@@ -35,9 +38,8 @@
 ### bug template
 
 ```markdown
-## 어떤 기능인가요?
+## 어떤 오류인가요?
 
-> 추가하려는 기능에 대해 간결하게 설명해주세요
 
 ## 작업 상세 내용
 
