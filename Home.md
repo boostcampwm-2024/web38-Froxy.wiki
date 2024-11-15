@@ -32,6 +32,10 @@ Gist에서 코드를 복제하고 실행 환경을 설정하는 번거로움 없
 
 ![image](https://github.com/user-attachments/assets/3b99d8b7-84e7-4555-a397-25757a067f2e)
 
+## 프로젝트 flow
+![flow](https://github.com/user-attachments/assets/49847a33-5851-4e6c-b109-689156b1a32f)
+
+
 ## 기술 스택
 
 <table>
