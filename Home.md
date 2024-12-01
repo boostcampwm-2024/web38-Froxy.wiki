@@ -1,5 +1,3 @@
-<br/><br/>
-
 <div align="center">
 
 <h1>Froxy</h1>
@@ -11,15 +9,16 @@
 </div>
 
 > Froxy는 개구리를 뜻하는 ‘Frog’와 ‘Proxy’의 합성어로, 사용자가 직접 코드를 실행하지 않고도 결과를 빠르게 확인할 수 있는 서비스입니다. 🐸💻 <br />
+>
 > Gist에서 코드를 복제하고 실행 환경을 설정하는 번거로움 없이, Froxy와 함께라면 폴짝! 뛰어넘어 간편하게 코드를 실행하고 결과를 확인할 수 있습니다. 다양한 기능을 통해 코드를 테스트하고 실행 결과를 즉시 확인해 보세요!
 
 <br />
 
 <div align="center">
 
-<a href="https://www.frog-froxy.site/">
-  <h3>지금 코드 실행하러 가기</h3>
-</a>
+<h3>
+<a href="https://www.frog-froxy.site/">지금 코드 실행하러 가기</a>
+</h3>
 
 [팀 노션](https://freckle-calliandra-79a.notion.site/Team38-F-Rog-12d9038c617380509fbdf4eb928e4238)
 |
@@ -34,30 +33,62 @@
 <div>
 <h2>목차</h2>
 
+- 주제 선정 동기
+- 주요 기능
+  - Gist 코드를 빠르게 게시하기
+  - 다른 사람의 Gist 확인하기
+  - Gist 코드를 빠르게 실행하기
+- FE 기술적 도전
+- BE 기술적 도전
+- 기술 스택
+- 프로젝트 아키텍처
+- 프로젝트 Flow
+- 팀원
+
 </div>
 
 ## ⭐️ 주제 선정 동기
 
-- 베이직, 챌린지에서 미션 수행 결과를 gist에 업로드하고 서로의 gist를 리뷰하면서 매번 clone해서 테스트해보는 것에서 번거로움을 느꼈었다.
-  ⇒ 따라서 쉽게 gist의 실행결과를 확인할 수 있는 서비스가 도움이 될 것이라고 생각했다.
-- 네이버 부스트 캠퍼들이 gist를 이용한 학습 과정에서 활용하기 좋은 주제라고 생각했다
+부스트캠프 챌린지 과정에서는 매일 도전 과제를 수행하며, 동시에 그룹원들의 과제를 Gist를 통해 확인하고 피드백하는 시간을 가집니다.
 
-<br/><br/>
+이 과정에서 캠퍼들은 Gist 경로를 찾아 로컬 환경에 클론(clone)한 뒤 실행하는 일련의 과정을 반복하게 되며, 특히 익숙하지 않은 도구를 사용하면서 이를 수행할 때 여러 가지 개발 환경 문제를 겪게 됩니다.
 
-## ⭐️ To Be
+Froxy는 이러한 반복적인 코드 확인과 실행 과정을 보다 간편하고 효율적으로 지원하기 위해 만들었습니다. Froxy는 캠퍼들이 실행 환경에서 발생하는 문제를 줄이고, 코드 리뷰와 피드백에 더 집중할 수 있는 환경을 제공합니다. 이를 통해 캠퍼들이 과제 수행과 코드 리뷰에 있어 생산성을 높이고, 학습 과정에 더 몰입할 수 있도록 돕는 것이 Froxy의 목표입니다.
 
-- 스터디 그룹원의 코드를 clone하지 않고 체크포인트를 점검할 수 있다.
-- 여러 캠퍼들의 결과들을 실행시키지 않고도 확인하여 코드리뷰 역량이 향상되기를 바란다.
+<table>
+    <tr>
+        <td align="center">
+            <img width="411" height="411" alt="image" src="https://github.com/user-attachments/assets/fefdd742-3748-46d6-b9b6-8da3f3ce299d">
+            <h6>검색하기 어려운 표</h6>
+        </td>
+        <td align="center">
+            <img width="411" height="411" alt="image" src="https://github.com/user-attachments/assets/3a181502-287c-4ad2-976a-0824b5116fa7">
+            <h6>그룹원을 태그나 제목으로 검색</h6>
+        </td>
+    </tr>
+</table>
 
-<br/><br/>
+## 주요 기능
 
-## 🔧 프로젝트 아키텍처
+### Gist 코드를 빠르게 게시하기
 
-![image](https://github.com/user-attachments/assets/3b99d8b7-84e7-4555-a397-25757a067f2e)
+> 사용자의 Gist 코드를 쉽고 빠르게 게시할 수 있게 만들었습니다.
 
-## 프로젝트 flow
+![생성](https://github.com/user-attachments/assets/deee5eb7-d79b-46fd-8f20-f3ab823f55ba)
 
-![flow](https://github.com/user-attachments/assets/49847a33-5851-4e6c-b109-689156b1a32f)
+### 다른 사람의 Gist 확인하기
+
+> 다른 캠퍼가 올린 Gist를 빠르게 찾을 수 있습니다.
+
+![목록](https://github.com/user-attachments/assets/90b33f0b-4ee5-481e-bfd7-2c0819d9be4d)
+
+### Gist 코드를 빠르게 실행하기
+
+> 코드의 입력값 제공해 빠르게 실행할 수 있습니다.
+
+## FE 기술적 도전
+
+## BE 기술적 도전
 
 ## 기술 스택
 
@@ -133,6 +164,14 @@
         </tr>
     </tbody>
 </table>
+
+## 🔧 프로젝트 아키텍처
+
+![image](https://github.com/user-attachments/assets/3b99d8b7-84e7-4555-a397-25757a067f2e)
+
+## 프로젝트 flow
+
+![flow](https://github.com/user-attachments/assets/49847a33-5851-4e6c-b109-689156b1a32f)
 
 ## 👥 팀원
 
