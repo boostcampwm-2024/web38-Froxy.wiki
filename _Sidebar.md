@@ -20,7 +20,12 @@
 <h2>🧑🏻‍💻 개발 기록</h2>
 
 <h3>민우</h3>
- <ul></ul>
+<ul>
+  <li><a href="https://github.com/boostcampwm-2024/web38-Froxy/wiki/%5B%EB%AF%BC%EC%9A%B0%5DEffective-Query-Key">Effective QueryKey (QueryKey Factory 구현해 사용하기)</a></li>
+  <li><a href="https://github.com/boostcampwm-2024/web38-Froxy/wiki/%5B%EB%AF%BC%EC%9A%B0%5DNoMoreIsOpen">NoMoreIsOpen (선언적인 프론트엔드 오버레이 관리)</a></li>
+  <li><a href="https://github.com/boostcampwm-2024/web38-Froxy/wiki/%5B%EB%AF%BC%EC%9A%B0%5DHusky%EB%A1%9C-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%9D%B4%EC%8A%88%EB%B2%88%ED%98%B8-%EC%BB%A4%EB%B0%8B%EC%97%90-%EC%9E%90%EB%8F%99%EC%9C%BC%EB%A1%9C-%EC%B6%94%EA%B0%80%ED%95%98%EA%B8%B0">Husky로 브랜치 이슈번호 커밋에 자동으로 추가하기</a></li>
+  <li><a href="https://github.com/boostcampwm-2024/web38-Froxy/wiki/%5B%EB%AF%BC%EC%9A%B0%5DTanstackRouterHandBook">TanstackRouter HandBook</a></li>
+</ul>
 
 <h3>나경</h3>
 <h3>준호</h3>
