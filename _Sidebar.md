@@ -26,9 +26,9 @@
 <h3>준호<h3>
   <ul>
     <li><a href="https://github.com/boostcampwm-2024/web38-Froxy/wiki/redis%E2%80%90queue%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%BB%A8%ED%85%8C%EC%9D%B4%EB%84%88-%EC%8A%A4%EC%BC%80%EC%A4%84%EB%A7%81">redis-queue를 이용한 컨테이너 스케쥴링</a></li>
+    <li><a href="https://github.com/boostcampwm-2024/web38-Froxy/wiki/Dockerode%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%BB%A8%ED%85%8C%EC%9D%B4%EB%84%88-%EC%82%AC%EC%9A%A9">dockerode를 이용한 컨테이너 사용</a></li>
   </ul>
 <h3>현지<h3>
-
 <h2>📆 Meeting</h2>
 
 <h3>✏️ 발표 자료</h3>
