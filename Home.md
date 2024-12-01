@@ -88,6 +88,45 @@ Froxy는 이러한 반복적인 코드 확인과 실행 과정을 보다 간편�
 
 ## 🧑🏻‍💻 FE 기술적 도전
 
+Froxy의 프론트엔드에서는 서버 데이터를 효과적으로 UI로 전달하는 것이 핵심 과제였습니다. 이를 위해 아래와 같은 기술적 도전에 집중했습니다.
+
+### QueryKey Factory로 QueryKey 구조화 하기
+
+> [Effective QueryKey](https://github.com/boostcampwm-2024/web38-Froxy/wiki/%5B%EB%AF%BC%EC%9A%B0%5DEffective-Query-Key)
+
+- Tanstack Query를 사용해 서버상태를 관리하고 있었기 때문에 각 도메인마다 **구조화된 QueryKey가** 필요했습니다.
+- 이를 위해, API 계층에서 사용하는 fetch 함수를 인자로 받아 **QueryKey와 QueryFunction을 함께 동적으로 생성하는 QueryKey Factory를 구현**했습니다.
+- 이를 통해 프론트 코드 전역에서 **구조화된 QueryOption들을 선언적으로 재사용**할 수 있었습니다.
+
+### 계층화와 도메인 모델
+
+> [나도 써 본 잘알려진 UI 패턴(프론트엔드 계층화, 도메인 모델 객체 활용)](<https://github.com/boostcampwm-2024/web38-Froxy/wiki/%5B%EB%AF%BC%EC%9A%B0%5D%EB%82%98%EB%8F%84-%EC%8D%A8%EB%B3%B4%EA%B3%A0-%EC%8B%B6%EC%9D%80-%EC%9E%98%EC%95%8C%EB%A0%A4%EC%A7%84-UI-%ED%8C%A8%ED%84%B4(%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EA%B3%84%EC%B8%B5%ED%99%94%EC%99%80,-%EB%8F%84%EB%A9%94%EC%9D%B8-%EB%AA%A8%EB%8D%B8-%EA%B0%9D%EC%B2%B4-%ED%99%9C%EC%9A%A9%ED%95%98%EA%B8%B0)>)
+
+- 프론트엔드 코드의 유지보수성을 높이기 위해 계층화된 아키텍처를 도입했습니다.
+- 각각의 계층(API, Query, Hook, UI)를 통해 추가 요구사항이 생겼을 때 필요한 코드를 **계층으로 분리해 독립적으로 개발**할 수 있었습니다.
+- 또한 **도메인 모델**을 설계해 각각에 도메인에 필요한 **비즈니스 로직을 캡슐화**해 UI에서 불필요한 비즈니스 로직을 선언하지 않고 UI로직만 관리할 수 있도록 했습니다.
+
+```mermaid
+sequenceDiagram
+    participant UI
+    participant Hooks
+    participant Query
+    participant API
+
+    UI->>Hooks: useCustomHook 호출
+    Hooks->>Query: 데이터 쿼리 요청 (fetch or mutate)
+    alt Cache HIT
+        Query->>Query: 캐시 데이터 반환
+        Query-->>Hooks: 도메인 Model과 쿼리 옵션 전달
+    else Cache MISS
+        Query->>API: HTTP 요청 전송 (Axios, fetch 등)
+        API-->>Query: 응답 데이터 반환 후 Model로 래핑
+        Query-->>Hooks: 도메인 Model과 쿼리 옵션 전달
+    end
+    Hooks-->>UI: 도메인 Model과 상태 전달
+    UI->>UI: UI 업데이트
+```
+
 ### MSW로 개발 효율화하기
 
 - MSW를 이용해서 백엔드의 API 개발이 완료되지 않은 상태에서 API 호출과 관련된 시나리오를 테스트할 수 있었습니다.
