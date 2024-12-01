@@ -68,7 +68,7 @@ Froxy는 이러한 반복적인 코드 확인과 실행 과정을 보다 간편�
     </tr>
 </table>
 
-## 주요 기능
+## 🐸 주요 기능
 
 ### Gist 코드를 빠르게 게시하기
 
@@ -86,11 +86,40 @@ Froxy는 이러한 반복적인 코드 확인과 실행 과정을 보다 간편�
 
 > 코드의 입력값 제공해 빠르게 실행할 수 있습니다.
 
-## FE 기술적 도전
+## 🧑🏻‍💻 FE 기술적 도전
 
-## BE 기술적 도전
+### MSW로 개발 효율화하기
 
-## 기술 스택
+- MSW를 이용해서 백엔드의 API 개발이 완료되지 않은 상태에서 API 호출과 관련된 시나리오를 테스트할 수 있었습니다.
+- MockRepository를 이용해 요청 조건에 따라 데이터를 동적으로 응답하도록 구현했습니다.
+- 이를 통해 인증이 필요한 요청에 대한 로직이나 tanstack query를 미리 적용해보고 테스트해볼 수 있어서 나중에 실제 API를 연결할 때 빠르게 진행할 수 있었습니다.
+
+### Suspense, ErrorBoundary로 Fallback 구현하기
+
+<table>
+  <tbody>
+    <tr>
+      <td align="center">
+        <img src="https://github.com/user-attachments/assets/0090295a-218f-4263-a0fc-75f354b47474"  alt="로딩 시 Fallback UI" />
+        <br />
+        <sub><b>로딩 시 Fallback UI</b></sub>
+      </td>
+      <td align="center">
+        <img src="https://github.com/user-attachments/assets/f73b4631-dda0-4caa-9be6-5e04ab7885b9"  alt="에러 시 Fallback UI" />
+        <br />
+        <sub><b>에러 시 Fallback UI</b></sub>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+- 리액트를 선언적으로 사용하기 위해서 로딩 상태는 Suspense가, 에러 상태는 ErrorBoundary가 관리하도록 역할을 분리하고자 했습니다.
+- Layout Shift 문제 방지와 사용자 경험 개선을 위해서 Skeleton UI를 사용해서 로딩 시 fallback UI를 구현했습니다.
+- ErrorBoundary와 tanstack query의 useQueryErrorResetBoundary() 훅을 이용해서 오류 발생 시 재시도가 가능하도록 에러 fallback UI를 구현했습니다.
+
+## 🧑🏻‍💻 BE 기술적 도전
+
+## 🔧 기술 스택
 
 <table>
     <thead>
@@ -169,7 +198,7 @@ Froxy는 이러한 반복적인 코드 확인과 실행 과정을 보다 간편�
 
 ![image](https://github.com/user-attachments/assets/3b99d8b7-84e7-4555-a397-25757a067f2e)
 
-## 프로젝트 flow
+## 🔧 프로젝트 flow
 
 ![flow](https://github.com/user-attachments/assets/49847a33-5851-4e6c-b109-689156b1a32f)
 
