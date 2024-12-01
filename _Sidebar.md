@@ -25,6 +25,7 @@
 <h3>나경<h3>
 <h3>준호<h3>
   <ul>
+    <li><a href="https://github.com/boostcampwm-2024/web38-Froxy/wiki/%EB%8F%84%EB%A9%94%EC%9D%B8-%EC%B6%94%EA%B0%80(Gabia,NCP)">도메인 설정(gabia & ncp)</a></li>
     <li><a href="https://github.com/boostcampwm-2024/web38-Froxy/wiki/Ncloud-%EC%84%9C%EB%B2%84-%EA%B5%AC%EC%B6%95%EA%B8%B0">Ncloud 구축기</a></li>
     <li><a href="https://github.com/boostcampwm-2024/web38-Froxy/wiki/redis%E2%80%90queue%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%BB%A8%ED%85%8C%EC%9D%B4%EB%84%88-%EC%8A%A4%EC%BC%80%EC%A4%84%EB%A7%81">redis-queue를 이용한 컨테이너 스케쥴링</a></li>
     <li><a href="https://github.com/boostcampwm-2024/web38-Froxy/wiki/Dockerode%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%BB%A8%ED%85%8C%EC%9D%B4%EB%84%88-%EC%82%AC%EC%9A%A9">dockerode를 이용한 컨테이너 사용</a></li>
