@@ -22,6 +22,7 @@
 <h3>민우</h3>
 <ul>
   <li><a href="https://github.com/boostcampwm-2024/web38-Froxy/wiki/%5B%EB%AF%BC%EC%9A%B0%5DEffective-Query-Key">Effective QueryKey (QueryKey Factory 구현해 사용하기)</a></li>
+  <li><a href="https://github.com/boostcampwm-2024/web38-Froxy/wiki/%5B%EB%AF%BC%EC%9A%B0%5D%EB%82%98%EB%8F%84-%EC%8D%A8%EB%B3%B4%EA%B3%A0-%EC%8B%B6%EC%9D%80-%EC%9E%98%EC%95%8C%EB%A0%A4%EC%A7%84-UI-%ED%8C%A8%ED%84%B4(%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EA%B3%84%EC%B8%B5%ED%99%94%EC%99%80,-%EB%8F%84%EB%A9%94%EC%9D%B8-%EB%AA%A8%EB%8D%B8-%EA%B0%9D%EC%B2%B4-%ED%99%9C%EC%9A%A9%ED%95%98%EA%B8%B0)">나도 써보고 싶은 잘알려진 UI 패턴(프론트엔드 계층화, 도메인 모델 객체 활용)</a></li>
   <li><a href="https://github.com/boostcampwm-2024/web38-Froxy/wiki/%5B%EB%AF%BC%EC%9A%B0%5DNoMoreIsOpen">NoMoreIsOpen (선언적인 프론트엔드 오버레이 관리)</a></li>
   <li><a href="https://github.com/boostcampwm-2024/web38-Froxy/wiki/%5B%EB%AF%BC%EC%9A%B0%5DHusky%EB%A1%9C-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%9D%B4%EC%8A%88%EB%B2%88%ED%98%B8-%EC%BB%A4%EB%B0%8B%EC%97%90-%EC%9E%90%EB%8F%99%EC%9C%BC%EB%A1%9C-%EC%B6%94%EA%B0%80%ED%95%98%EA%B8%B0">Husky로 브랜치 이슈번호 커밋에 자동으로 추가하기</a></li>
   <li><a href="https://github.com/boostcampwm-2024/web38-Froxy/wiki/%5B%EB%AF%BC%EC%9A%B0%5DTanstackRouterHandBook">TanstackRouter HandBook</a></li>
