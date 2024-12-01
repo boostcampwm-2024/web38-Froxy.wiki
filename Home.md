@@ -2,7 +2,7 @@
 
 <h1>Froxy</h1>
 
-<img src="https://github.com/user-attachments/assets/dfe6fff4-5cbe-458e-bb57-a6cc3b2b9efd" width="200">
+<img width="1920" alt="Portfolio UI Kit Cover" src="https://github.com/user-attachments/assets/29ec8728-8696-4cb9-87bd-2c58ed83a9c8">
 
 <h6>빠르고 간편하게 코드를 실행하세요 🐸</h6>
 
