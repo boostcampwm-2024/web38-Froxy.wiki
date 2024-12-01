@@ -28,6 +28,12 @@
 </ul>
 
 <h3>나경</h3>
+<ul>
+  <li><a href="https://github.com/boostcampwm-2024/web38-Froxy/wiki/MSW">MSW로 프론트엔드 개발 효율화하기</a></li>
+  <li><a href="https://github.com/boostcampwm-2024/web38-Froxy/wiki/Suspense+ErrorBoundary">Suspense + Error Boundary로 Fallback 구현하기</a></li>
+  <li><a href="https://github.com/boostcampwm-2024/web38-Froxy/wiki/FSD">깔끔한 프론트엔드 폴더 구조를 향한 여정</a></li>
+</ul>
+
 <h3>준호</h3>
   <ul>
 
