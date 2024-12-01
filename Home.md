@@ -33,17 +33,17 @@
 <div>
 <h2>목차</h2>
 
-- 주제 선정 동기
-- 주요 기능
-  - Gist 코드를 빠르게 게시하기
-  - 다른 사람의 Gist 확인하기
-  - Gist 코드를 빠르게 실행하기
-- FE 기술적 도전
-- BE 기술적 도전
-- 기술 스택
-- 프로젝트 아키텍처
-- 프로젝트 Flow
-- 팀원
+- [주제 선정 동기](https://github.com/boostcampwm-2024/web38-Froxy/wiki#%EF%B8%8F-%EC%A3%BC%EC%A0%9C-%EC%84%A0%EC%A0%95-%EB%8F%99%EA%B8%B0)
+- [주요 기능](https://github.com/boostcampwm-2024/web38-Froxy/wiki#%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5)
+  - [Gist 코드를 빠르게 게시하기](https://github.com/boostcampwm-2024/web38-Froxy/wiki#gist-%EC%BD%94%EB%93%9C%EB%A5%BC-%EB%B9%A0%EB%A5%B4%EA%B2%8C-%EA%B2%8C%EC%8B%9C%ED%95%98%EA%B8%B0)
+  - [다른 사람의 Gist 확인하기](https://github.com/boostcampwm-2024/web38-Froxy/wiki#%EB%8B%A4%EB%A5%B8-%EC%82%AC%EB%9E%8C%EC%9D%98-gist-%ED%99%95%EC%9D%B8%ED%95%98%EA%B8%B0)
+  - [Gist 코드를 빠르게 실행하기](https://github.com/boostcampwm-2024/web38-Froxy/wiki#gist-%EC%BD%94%EB%93%9C%EB%A5%BC-%EB%B9%A0%EB%A5%B4%EA%B2%8C-%EC%8B%A4%ED%96%89%ED%95%98%EA%B8%B0)
+- [FE 기술적 도전](https://github.com/boostcampwm-2024/web38-Froxy/wiki#fe-%EA%B8%B0%EC%88%A0%EC%A0%81-%EB%8F%84%EC%A0%84)
+- [BE 기술적 도전](https://github.com/boostcampwm-2024/web38-Froxy/wiki#be-%EA%B8%B0%EC%88%A0%EC%A0%81-%EB%8F%84%EC%A0%84)
+- [기술 스택](https://github.com/boostcampwm-2024/web38-Froxy/wiki#%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
+- [프로젝트 아키텍처](https://github.com/boostcampwm-2024/web38-Froxy/wiki#-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
+- [프로젝트 Flow](https://github.com/boostcampwm-2024/web38-Froxy/wiki#%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-flow)
+- [팀원](https://github.com/boostcampwm-2024/web38-Froxy/wiki#-%ED%8C%80%EC%9B%90)
 
 </div>
 
