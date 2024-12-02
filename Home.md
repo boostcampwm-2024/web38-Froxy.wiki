@@ -161,20 +161,27 @@ sequenceDiagram
 - ErrorBoundary와 tanstack query의 **useQueryErrorResetBoundary()** 훅을 이용해서 오류 발생 시 **재시도**가 가능하도록 에러 fallback UI를 구현했습니다.
 
 ## 🧑🏻‍💻 BE 기술적 도전
+
 ### docker를 이용한 코드 실행
+
 > [dockerode를 이용한 컨테이너 관리](https://github.com/boostcampwm-2024/web38-Froxy/wiki/Dockerode%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%BB%A8%ED%85%8C%EC%9D%B4%EB%84%88-%EC%82%AC%EC%9A%A9)
+
 - 쉘을 이용한 방법보다는 nest에서 직접 docker를 관리하고자 했습니다.
 - git clone, image build보다 빠른 속도를 위해 컨테이너에 직접 파일을 parsing, 삽입하도록 구현했습니다.
 - 컨테이너와 소켓을 통해 입출력 결과를 반환할 수 있습니다.
+
 ### queue & pool을 이용한 스케줄링
+
 > [Redis-queue를 이용한 컨테이너 스케줄링](https://github.com/boostcampwm-2024/web38-Froxy/wiki/redis%E2%80%90queue%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%BB%A8%ED%85%8C%EC%9D%B4%EB%84%88-%EC%8A%A4%EC%BC%80%EC%A4%84%EB%A7%81)
+
 - queue를 이용해 요청이 순차적으로 처리되도록 했습니다.
 - container pool을 직접 관리하여 리소스 사용률을 감소시켰습니다.
+
 ```mermaid
 graph LR
     API[API 요청] -->|요청 추가| RedisQueue[Redis Queue]
         RedisQueue -->|작업 요청| DockerService[Docker 서비스]
-    
+
     DockerService -->|컨테이너 요청| Pool[컨테이너 Pool]
         Pool -->|할당된 컨테이너| Container[컨테이너]
         Container -->|작업 실행| Task[js 실행]
@@ -182,16 +189,25 @@ graph LR
         Container -->|컨테이너 반납| Pool
         Container -->|작업 결과| Response[API 응답]
         DockerService -->|결과 반환| RedisQueue
-   
+
 
 ```
-### gistapi 모듈화
-- 모듈화얘기
-- 라이브러리 버전이슈
-=> 
-### typeorm 적용
-- 관계나누기(N:M)
 
+### Octokit 클라이언트 대신 직접 Gist API 모듈화
+
+> [사용자 지정 Gist API 파싱 모듈](https://github.com/boostcampwm-2024/web38-Froxy/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%A7%80%EC%A0%95-gist-api-%ED%8C%8C%EC%8B%B1-%EB%AA%A8%EB%93%88)
+
+- GitHub 공식 client Octokit 모듈 사용이 nest와의 호환성 문제로 인하여 REST API를 통해 모듈을 직접 구현했습니다.
+- 이때 type-safe한 환경을 만들기 위해서 응답과 요청에 대한 type 추론이 가능하도록 설계했습니다.
+- 이는TypeScript의 장점을 최대한 활용할 수 있도록 dto로 파싱하여 응답을 필터링하고 유효성 검사를 할 수 있게 되었습니다.
+
+### TypeORM을 통한 다대다 테이블 관리
+
+> [typeORM 다대다 테이블 트러블 슈팅](https://github.com/boostcampwm-2024/web38-Froxy/wiki/typeORM-%EB%8B%A4%EB%8C%80%EB%8B%A4-%EC%86%8D%EC%84%B1-%EB%8D%B0%EC%9D%B4%ED%84%B0-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85)
+
+- update 함수를 쓰는 과정에서 **다대다 관계**의 데이터는 관계 테이블을 통해 연결되기 때문에, 직접 필드로 접근해 조건을 걸 수 없는 문제를 발견했습니다.
+- 다대다 관계를 사용하는 repository에서 update 사용 시, 쉽게 보이는 오류이며 save로 임시로 오류를 막았으나 find 및 save로 인한 원자성 해침을 막기 위한 방침이 필요했습니다.
+- 또한 tag 미사용 시 데이터를 자동으로 삭제하는 기능을 위해서, tag-lotus relation 테이블을 추가하여 one-many 관계로 분리하였습니다.
 
 ## 🔧 기술 스택
 
