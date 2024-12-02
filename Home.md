@@ -39,7 +39,19 @@
   - [다른 사람의 Gist 확인하기](https://github.com/boostcampwm-2024/web38-Froxy/wiki#%EB%8B%A4%EB%A5%B8-%EC%82%AC%EB%9E%8C%EC%9D%98-gist-%ED%99%95%EC%9D%B8%ED%95%98%EA%B8%B0)
   - [Gist 코드를 빠르게 실행하기](https://github.com/boostcampwm-2024/web38-Froxy/wiki#gist-%EC%BD%94%EB%93%9C%EB%A5%BC-%EB%B9%A0%EB%A5%B4%EA%B2%8C-%EC%8B%A4%ED%96%89%ED%95%98%EA%B8%B0)
 - [FE 기술적 도전](https://github.com/boostcampwm-2024/web38-Froxy/wiki#fe-%EA%B8%B0%EC%88%A0%EC%A0%81-%EB%8F%84%EC%A0%84)
+
+  - [QueryKey Factory로 QueryKey 구조화 하기](https://github.com/boostcampwm-2024/web38-Froxy/wiki#querykey-factory%EB%A1%9C-querykey-%EA%B5%AC%EC%A1%B0%ED%99%94-%ED%95%98%EA%B8%B0)
+  - [계층화와 도메인 모델](https://github.com/boostcampwm-2024/web38-Froxy/wiki#%EA%B3%84%EC%B8%B5%ED%99%94%EC%99%80-%EB%8F%84%EB%A9%94%EC%9D%B8-%EB%AA%A8%EB%8D%B8)
+  - [MSW로 개발 효율화하기](https://github.com/boostcampwm-2024/web38-Froxy/wiki#msw%EB%A1%9C-%EA%B0%9C%EB%B0%9C-%ED%9A%A8%EC%9C%A8%ED%99%94%ED%95%98%EA%B8%B0)
+  - [Suspense, ErrorBoundary로 Fallback 구현하기](https://github.com/boostcampwm-2024/web38-Froxy/wiki#suspense-errorboundary%EB%A1%9C-fallback-%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0)
+
 - [BE 기술적 도전](https://github.com/boostcampwm-2024/web38-Froxy/wiki#be-%EA%B8%B0%EC%88%A0%EC%A0%81-%EB%8F%84%EC%A0%84)
+
+  - [docker를 이용한 코드 실행](https://github.com/boostcampwm-2024/web38-Froxy/wiki#docker%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%BD%94%EB%93%9C-%EC%8B%A4%ED%96%89)
+  - [queue & pool을 이용한 스케줄링](https://github.com/boostcampwm-2024/web38-Froxy/wiki#queue--pool%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%8A%A4%EC%BC%80%EC%A4%84%EB%A7%81)
+  - [Octokit 클라이언트 대신 직접 Gist API 모듈화](https://github.com/boostcampwm-2024/web38-Froxy/wiki#octokit-%ED%81%B4%EB%9D%BC%EC%9D%B4%EC%96%B8%ED%8A%B8-%EB%8C%80%EC%8B%A0-%EC%A7%81%EC%A0%91-gist-api-%EB%AA%A8%EB%93%88%ED%99%94)
+  - [TypeORM을 통한 다대다 테이블 관리](https://github.com/boostcampwm-2024/web38-Froxy/wiki#typeorm%EC%9D%84-%ED%86%B5%ED%95%9C-%EB%8B%A4%EB%8C%80%EB%8B%A4-%ED%85%8C%EC%9D%B4%EB%B8%94-%EA%B4%80%EB%A6%AC)
+
 - [기술 스택](https://github.com/boostcampwm-2024/web38-Froxy/wiki#%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
 - [프로젝트 아키텍처](https://github.com/boostcampwm-2024/web38-Froxy/wiki#-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
 - [프로젝트 Flow](https://github.com/boostcampwm-2024/web38-Froxy/wiki#%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-flow)
