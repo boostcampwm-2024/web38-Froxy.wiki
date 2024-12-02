@@ -161,6 +161,37 @@ sequenceDiagram
 - ErrorBoundary와 tanstack query의 **useQueryErrorResetBoundary()** 훅을 이용해서 오류 발생 시 **재시도**가 가능하도록 에러 fallback UI를 구현했습니다.
 
 ## 🧑🏻‍💻 BE 기술적 도전
+### docker를 이용한 코드 실행
+> [dockerode를 이용한 컨테이너 관리](https://github.com/boostcampwm-2024/web38-Froxy/wiki/Dockerode%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%BB%A8%ED%85%8C%EC%9D%B4%EB%84%88-%EC%82%AC%EC%9A%A9)
+- 쉘을 이용한 방법보다는 nest에서 직접 docker를 관리하고자 했습니다.
+- git clone, image build보다 빠른 속도를 위해 컨테이너에 직접 파일을 parsing, 삽입하도록 구현했습니다.
+- 컨테이너와 소켓을 통해 입출력 결과를 반환할 수 있습니다.
+### queue & pool을 이용한 스케줄링
+> [Redis-queue를 이용한 컨테이너 스케줄링](https://github.com/boostcampwm-2024/web38-Froxy/wiki/redis%E2%80%90queue%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%BB%A8%ED%85%8C%EC%9D%B4%EB%84%88-%EC%8A%A4%EC%BC%80%EC%A4%84%EB%A7%81)
+- queue를 이용해 요청이 순차적으로 처리되도록 했습니다.
+- container pool을 직접 관리하여 리소스 사용률을 감소시켰습니다.
+```mermaid
+graph LR
+    API[API 요청] -->|요청 추가| RedisQueue[Redis Queue]
+        RedisQueue -->|작업 요청| DockerService[Docker 서비스]
+    
+    DockerService -->|컨테이너 요청| Pool[컨테이너 Pool]
+        Pool -->|할당된 컨테이너| Container[컨테이너]
+        Container -->|작업 실행| Task[js 실행]
+        Task -->|결과 반환| Container
+        Container -->|컨테이너 반납| Pool
+        Container -->|작업 결과| Response[API 응답]
+        DockerService -->|결과 반환| RedisQueue
+   
+
+```
+### gistapi 모듈화
+- 모듈화얘기
+- 라이브러리 버전이슈
+=> 
+### typeorm 적용
+- 관계나누기(N:M)
+
 
 ## 🔧 기술 스택
 
