@@ -47,6 +47,7 @@
   </ul>
    
 <h3>현지</h3>
+<ul>
   <li><a href="https://github.com/boostcampwm-2024/web38-Froxy/wiki/%EC%82%AC%EC%9A%A9-gist-api-%EC%A0%95%EB%A6%AC">사용 gist api 정리</a></li>
   <li><a href="https://github.com/boostcampwm-2024/web38-Froxy/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%A7%80%EC%A0%95-gist-api-%ED%8C%8C%EC%8B%B1-%EB%AA%A8%EB%93%88">사용자 정의 gist api 파싱 모듈</a></li>
   <li><a href="https://github.com/boostcampwm-2024/web38-Froxy/wiki/erd-%EB%AA%A8%EB%8D%B8-%EB%B3%80%EC%B2%9C%EC%82%AC">erd 모델 변천사</a></li>
@@ -54,6 +55,7 @@
   <li><a href="https://github.com/boostcampwm-2024/web38-Froxy/wiki/typeORM-%EB%8B%A4%EB%8C%80%EB%8B%A4-%EC%86%8D%EC%84%B1-%EB%8D%B0%EC%9D%B4%ED%84%B0-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85">typeORM 다대다 속성 데이터 트러블 슈팅 </a></li>
   
 
+  </ul>
 <h2>📆 Meeting</h2>
 
 <h3>✏️ 발표 자료</h3>
